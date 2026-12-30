@@ -24,10 +24,10 @@ export const projects = [
     title: "Horrorlogica",
     tagline: "When logic is no longer enough.",
     category: "Horror roleplaying · In development",
-    description: "A German village and its watchmaker lie at the heart of Horrorlogica, an original tabletop horror project in development.",
-    introduction: "Horrorlogica is a tabletop horror roleplaying project set in a German village. Its watchmaker is at the centre of a story about what happens when familiar things stop making sense.",
-    image: "/images/horrorlogica.webp",
-    alt: "A distant circle of light reflected in a dark lake beneath a foggy tree line.",
+    description: "An isolated German village, the late 1880s. The watchmaker is dead, and the old clock tower has begun to strike out of time.",
+    introduction: "A letter from watchmaker Ottomar Genta brings you to a remote German village in the late 1880s. By the time you arrive, he is dead. He leaves behind a workshop full of tools and notes, an ancient clock tower that no longer strikes the right hour, and one last warning: never let it strike thirteen. In this tabletop horror mystery, every lead you follow costs time.",
+    image: "/images/horrorlogica-watchmakers-workshop.webp",
+    alt: "An open watch and tools on a workbench overlooking a German village and its stone clock tower.",
   },
 ] as const;
 
