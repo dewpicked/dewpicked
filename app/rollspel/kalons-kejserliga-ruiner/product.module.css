@@ -80,3 +80,12 @@
   .heroGrid { grid-template-columns: 1fr; }
   .cover { width: min(78vw, 360px); }
 }
+
+.disclosures {
+  border-top: 1px solid #5b4b37;
+  padding-block: 36px 64px;
+}
+
+.disclosures h2 { font-size: 1.5rem; }
+.disclosures p { max-width: 72ch; margin-top: 8px; color: var(--kalon-muted); line-height: 1.7; }
+.disclosures p + h2 { margin-top: 24px; }

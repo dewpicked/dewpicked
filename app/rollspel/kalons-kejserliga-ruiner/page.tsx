@@ -60,6 +60,12 @@ export default function KalonPage() {
           <p className={styles.availability}>Äventyret blir tillgängligt som kostnadsfri PDF utan registrering.</p>
         </section>
       </div>
+      <section className={`frame ${styles.disclosures}`} aria-labelledby="kalon-license">
+        <h2 id="kalon-license">Licens</h2>
+        <p>{kalon.license}</p>
+        <h2>Om användningen av AI</h2>
+        <p>{kalon.aiDisclosure}</p>
+      </section>
     </article>
   );
 }

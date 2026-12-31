@@ -25,10 +25,15 @@ export default function Home() {
         </div>
         {projects.map(project => <ProjectCard key={project.slug} project={project} />)}
         <article className="kalon-listing" lang="sv">
-          <p className="eyebrow">Rollspelsäventyr · Drakar och Demoner</p>
-          <h3>{kalon.title}</h3>
-          <p className="description">{kalon.description}</p>
-          <Link className="text-link" href={kalon.path}>Utforska äventyret <span aria-hidden="true">↗</span></Link>
+          <div className="kalon-listing-art">
+            <Image src="/images/kalon/ruiner.webp" alt="En stenruin framför en skogsklädd dal och dimmiga berg." fill sizes="(max-width: 760px) 100vw, 55vw" />
+          </div>
+          <div className="kalon-listing-copy">
+            <p className="eyebrow">Rollspelsäventyr · Drakar och Demoner</p>
+            <h3>{kalon.title}</h3>
+            <p className="description">{kalon.description}</p>
+            <Link className="text-link" href={kalon.path}>Utforska äventyret <span aria-hidden="true">↗</span></Link>
+          </div>
         </article>
       </section>
       <section className="studio-note">
