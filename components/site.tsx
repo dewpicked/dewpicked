@@ -16,10 +16,10 @@ export function Header() {
     <header className="site-header">
       <div className="frame flex flex-wrap items-center justify-between gap-x-8 gap-y-4">
         <Link href="/" className="brand"><Mark /> <span>DEWPICKED</span></Link>
-        <nav aria-label="Main navigation" className="flex flex-wrap gap-x-7 gap-y-3">
-          <Link href="/">Home</Link>
+        <nav aria-label="Huvudmeny" className="flex flex-wrap gap-x-7 gap-y-3">
+          <Link href="/">Start</Link>
           {projects.map(({ slug, title }) => <Link key={slug} href={`/${slug}`}>{title}</Link>)}
-          <Link href="/about">About</Link>
+          <Link href="/about">Om oss</Link>
         </nav>
       </div>
     </header>
@@ -48,7 +48,7 @@ export function ProjectCard({ project }: { project: Project }) {
         <h3>{project.title}</h3>
         <p className="tagline">{project.tagline}</p>
         <p className="description">{project.description}</p>
-        <Link className="text-link" href={`/${project.slug}`}>Explore {project.title} <span aria-hidden="true">↗</span></Link>
+        <Link className="text-link" href={`/${project.slug}`}>Utforska {project.title} <span aria-hidden="true">↗</span></Link>
       </div>
     </article>
   );

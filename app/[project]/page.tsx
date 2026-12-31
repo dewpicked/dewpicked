@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const project = await resolveProject(params);
   const teaser = project.slug === "der-verein";
   const description = teaser
-    ? "Prague, 1888. An invitation to Der Verein, an investigative tabletop roleplaying game of historical mystery and occult horror."
+    ? "Prag, 1888. En inbjudan till Der Verein, ett undersökande bordsrollspel om historiska mysterier och ockult skräck."
     : project.description;
   return {
     title: project.title,
@@ -29,10 +29,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     alternates: { canonical: `/${project.slug}` },
     openGraph: {
       title: project.title,
+      locale: "sv_SE",
       description,
       url: `/${project.slug}`,
       images: [teaser
-        ? { url: "/images/der-verein/townhouse.jpg", alt: "A gaslit Prague townhouse at dusk" }
+        ? { url: "/images/der-verein/townhouse.jpg", alt: "Ett gasupplyst stadshus i Prag i skymningen" }
         : { url: project.image, alt: project.alt }],
     },
   };
@@ -53,9 +54,9 @@ export default async function ProjectPage({ params }: Props) {
         </div>
       </header>
       <div className="frame reading">
-        <h2>About the project</h2>
+        <h2>Om äventyret</h2>
         <p>{project.introduction}</p>
-        <Link className="text-link" href="/#projects"><span aria-hidden="true">←</span> All projects</Link>
+        <Link className="text-link" href="/#projects"><span aria-hidden="true">←</span> Alla rollspel</Link>
       </div>
     </article>
   );
