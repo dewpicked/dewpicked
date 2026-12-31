@@ -72,3 +72,18 @@ nav a:hover { color: var(--ink); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+.kalon-listing {
+  margin-top: 26px;
+  padding: clamp(26px, 5vw, 64px);
+  border: 1px solid #5b4b37;
+  background: linear-gradient(120deg, #33281d, #211c16);
+}
+
+.kalon-listing .eyebrow { color: var(--gold); }
+.kalon-listing h3 {
+  margin-block: 12px;
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  line-height: 1.05;
+}
+.kalon-listing .description { max-width: 62ch; }

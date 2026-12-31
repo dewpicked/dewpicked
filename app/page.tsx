@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ProjectCard } from "../components/site";
+import { kalon } from "../content/kalon";
 import { projects, studio } from "../content/studio";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
@@ -23,6 +24,12 @@ export default function Home() {
           <span aria-hidden="true" />
         </div>
         {projects.map(project => <ProjectCard key={project.slug} project={project} />)}
+        <article className="kalon-listing" lang="sv">
+          <p className="eyebrow">Rollspelsäventyr · Drakar och Demoner</p>
+          <h3>{kalon.title}</h3>
+          <p className="description">{kalon.description}</p>
+          <Link className="text-link" href={kalon.path}>Utforska äventyret <span aria-hidden="true">↗</span></Link>
+        </article>
       </section>
       <section className="studio-note">
         <div className="frame">
